@@ -1,0 +1,46 @@
+body {
+    background: rgb(206, 206, 206);
+    font-family: "Roboto", sans-serif;
+}
+
+.post {
+    background: whitesmoke;
+    text-align: center;
+    width: 30em;
+    height:auto;
+    margin:auto;
+
+}
+
+.postheader {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+
+.postheader-left {
+    display:flex;
+
+}
+
+.postheader-left p {
+    margin: 0px;
+    Font-weight: bold; 
+}
+
+
+.postheader-right {
+    Display:flex;
+    justify-content:right;
+}
+
+
+.postimage img {
+    max-width: 100%;
+}
+
+.posticons{
+    display:flex;
+
+}
