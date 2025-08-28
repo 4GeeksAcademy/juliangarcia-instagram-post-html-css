@@ -6,41 +6,95 @@ body {
 .post {
     background: whitesmoke;
     text-align: center;
-    width: 30em;
-    height:auto;
-    margin:auto;
+    width: 25em;
+    height: auto;
+    margin: auto;
 
 }
 
 .postheader {
     display: flex;
     justify-content: space-between;
-    padding: 10px;
+    padding: 10px 5px 10px;
+    align-items: center;
 
 }
 
 .postheader-left {
-    display:flex;
+    display: flex;
 
 }
 
 .postheader-left p {
     margin: 0px;
-    Font-weight: bold; 
+    font-size: small;
+}
+
+
+.postheader-left i {
+    font-size: 200%;
+
+}
+
+.posttitle {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.posttitle div:first-child {
+    font-weight: bold;
 }
 
 
 .postheader-right {
-    Display:flex;
-    justify-content:right;
+    Display: flex;
+
 }
+
+.postheader-right i {
+    font-size: 150%;
+}
+
 
 
 .postimage img {
     max-width: 100%;
 }
 
-.posticons{
-    display:flex;
+.postbody {
+    padding: 5px;
+}
+
+.posticons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 150%;
+    padding: 1.5% 0.5% 1.5% 0.5%;
+}
+
+.posticons-right {
+    display: flex;
+
+}
+
+.posticons-left {
+    display: flex;
+    
+}
+
+.liked {
+    padding-bottom: 1em;
+}
+
+.postparagraph {
+    padding: 0.3em;
+    text-align: justify;
+
+}
+
+.postparagraph p {
+    margin: 0px;
 
 }
